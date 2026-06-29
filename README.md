@@ -3,7 +3,7 @@
 **`Graduando em Análise e Desenvolvimento de sistemas`**
 
 Sejam bem-vindos ao meu perfil do Github! <br>
-Me chamo Tiago Soares, sou soteropolitano e graduando em Análise e Desenvolvimento de Sistemas. Tenho por objetivo de atuar na área de DevOps ou CyberSecurity, e para isso busco sempre o aprendizado contínuo. 
+Me chamo Tiago Soares, graduando em Análise e Desenvolvimento de Sistemas. Tenho por objetivo de atuar na área de Devesenvolvimento Back-end ou CyberSecurity, e para isso busco sempre o aprendizado contínuo. 
 
 <p align="left">
   <a href="SEU_LINKEDIN_AQUI">
